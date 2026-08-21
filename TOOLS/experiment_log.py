@@ -1,0 +1,1 @@
+def build(x): return [{"experiment":v,"approved":False} for v in x]
